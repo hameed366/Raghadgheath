@@ -1,0 +1,20 @@
+{
+  "name": "مملكة رغد السحرية للرياضيات",
+  "short_name": "مملكة رغد",
+  "lang": "ar",
+  "dir": "rtl",
+  "id": "./",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#eee4ff",
+  "theme_color": "#eee4ff",
+  "icons": [
+    {
+      "src": "icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any"
+    }
+  ]
+}
